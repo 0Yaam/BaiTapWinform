@@ -1,0 +1,14 @@
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap01-Cau01\obj\Debug\BaiTap01-Cau01.csproj.AssemblyReference.cache
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap01-Cau01\obj\Debug\BaiTap01_Cau01.frmChinh.resources
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap01-Cau01\obj\Debug\BaiTap01_Cau01.frmBai1.resources
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap01-Cau01\obj\Debug\BaiTap01_Cau01.Properties.Resources.resources
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap01-Cau01\obj\Debug\BaiTap01-Cau01.csproj.GenerateResource.cache
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap01-Cau01\obj\Debug\BaiTap01-Cau01.csproj.CoreCompileInputs.cache
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap01-Cau01\bin\Debug\BaiTap01-Cau01.exe.config
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap01-Cau01\bin\Debug\BaiTap01-Cau01.exe
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap01-Cau01\bin\Debug\BaiTap01-Cau01.pdb
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap01-Cau01\obj\Debug\BaiTap01-Cau01.exe
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap01-Cau01\obj\Debug\BaiTap01-Cau01.pdb
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap01-Cau01\obj\Debug\BaiTap01-Cau01.exe.config
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap01-Cau01\obj\Debug\BaiTap01_Cau01.frmBai2.resources
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap01-Cau01\obj\Debug\BaiTap01_Cau01.frmBai3.resources

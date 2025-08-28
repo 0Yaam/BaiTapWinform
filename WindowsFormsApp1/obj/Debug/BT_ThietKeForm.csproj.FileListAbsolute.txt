@@ -1,0 +1,15 @@
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\WindowsFormsApp1\obj\Debug\BT_ThietKeForm.csproj.AssemblyReference.cache
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\WindowsFormsApp1\obj\Debug\BT_ThietKeForm.csproj.GenerateResource.cache
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\WindowsFormsApp1\obj\Debug\BT_ThietKeForm.csproj.CoreCompileInputs.cache
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Bai1.resources
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmChinh.resources
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Bai2.resources
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Bai3.resources
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Bai4.resources

@@ -1,0 +1,14 @@
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap04\bin\Debug\BaiTap04.exe.config
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap04\bin\Debug\BaiTap04.exe
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap04\bin\Debug\BaiTap04.pdb
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap04\obj\Debug\BaiTap04.csproj.AssemblyReference.cache
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap04\obj\Debug\BaiTap04.Form1.resources
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap04\obj\Debug\BaiTap04.frmBai1.resources
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap04\obj\Debug\BaiTap04.frmBai2.resources
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap04\obj\Debug\BaiTap04.frmBai3.resources
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap04\obj\Debug\BaiTap04.Properties.Resources.resources
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap04\obj\Debug\BaiTap04.csproj.GenerateResource.cache
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap04\obj\Debug\BaiTap04.csproj.CoreCompileInputs.cache
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap04\obj\Debug\BaiTap04.exe
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap04\obj\Debug\BaiTap04.pdb
+C:\Users\TruongDan\source\repos\BaiThucHanhBuoi1\BaiTap04\obj\Debug\BaiTap04.exe.config
